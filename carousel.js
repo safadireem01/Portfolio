@@ -35,8 +35,18 @@ document.querySelectorAll('[data-count]').forEach(el => {
 // ===== Lightbox: click a screen to enlarge =====
 const lb = document.createElement('div'); lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-label', 'Enlarged image');
 lb.innerHTML = '<img alt="">'; document.body.appendChild(lb);
-const lbi = lb.querySelector('img'), closeLb = () => lb.classList.remove('open');
-document.querySelectorAll('.shots img').forEach(i => i.addEventListener('click', () => { lbi.src = i.src; lbi.alt = i.alt; lb.classList.add('open') }));
+const lbi = lb.querySelector('img'),
+  openLb = img => { lbi.src = img.src; lbi.alt = img.alt; lb.classList.add('open') },
+  closeLb = () => lb.classList.remove('open');
+document.querySelectorAll('.shots img, .cs-figure-frame img').forEach(i => i.addEventListener('click', () => openLb(i)));
+document.querySelectorAll('.wf-shot').forEach(btn => btn.addEventListener('click', () => {
+  const img = btn.querySelector('img');
+  if (img) openLb(img);
+}));
+document.querySelectorAll('.cs-zoom-btn').forEach(btn => btn.addEventListener('click', () => {
+  const img = btn.closest('.cs-figure')?.querySelector('img');
+  if (img) openLb(img);
+}));
 lb.addEventListener('click', closeLb); addEventListener('keydown', e => { if (e.key === 'Escape') closeLb() });
 
 // ===== Light / dark toggle =====
