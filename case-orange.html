@@ -40,21 +40,11 @@
             </div>
             <article class="cs">
                 <section class="cs-sec">
-                    <h2>Project Summary — TL;DR</h2>
+                    <h2>Project Summary</h2>
                     <p>During my UI/UX Design Internship at Orange Jordan, I worked on a mobile app concept that allows
                         customers to book appointments at Orange stores. I focused on organizing the booking journey,
                         designing the interface, and creating interactive Figma prototypes.</p>
                 </section>
-                <div class="gallery carousel-wrapper"><button class="nb prev"
-                        aria-label="Previous"><span>&#10094;</span></button><button class="nb next"
-                        aria-label="Next"><span>&#10095;</span></button>
-                    <div class="shots project-images"><img src="orange-1.webp" width="341" height="763"
-                            alt="Orange screen 1" loading="lazy"><img src="orange-2.webp" width="345" height="761"
-                            alt="Orange screen 2" loading="lazy"><img src="orange-3.webp" width="337" height="762"
-                            alt="Orange screen 3" loading="lazy"><img src="orange-4.webp" width="336" height="757"
-                            alt="Orange screen 4" loading="lazy"><img src="orange-5.webp" width="337" height="757"
-                            alt="Orange screen 5" loading="lazy"></div>
-                </div>
                 <section class="cs-sec">
                     <h2>Project Information</h2>
                     <dl class="meta cs-meta">
@@ -85,75 +75,183 @@
                     </dl>
                 </section>
                 <section class="cs-sec">
-                    <h2>The Problem</h2>
-                    <p>Customers may need to visit Orange stores for different services, including getting a new SIM
-                        card, purchasing a mobile device, paying bills, or requesting general assistance.</p>
-                    <p>The challenge was to design an organized booking experience that helps customers select the
-                        service they need, choose a suitable branch, and schedule their visit through a clear sequence
-                        of steps.</p>
+                    <h2>Problem Statement</h2>
+                    <h5> The Challenge</h5>
+                    <p>Customers often need to visit Orange branches to access different services,
+                        such as purchasing a new SIM card, subscribing to internet packages, paying bills,
+                        or making general inquiries.
+                        Without a convenient appointment booking experience, customers may
+                        face uncertainty about waiting
+                        times, service availability, and branch selection.</p>
+
+                    <p>How might we create a simple and user-friendly mobile appointment booking experience that allows
+                        Orange customers to schedule branch visits in advance, choose the services they need,
+                        and reduce unnecessary waiting time?</p>
                 </section>
                 <section class="cs-sec">
-                    <h2>Research</h2>
-                    <p>No formal user interviews, surveys, or usability testing results were collected as part of my
-                        documented work on this project.</p>
-                    <p>Instead, I focused on understanding the booking requirements and organizing the main services and
-                        steps into a clear user journey.</p>
-                    <p>The main design considerations were:</p>
+                    <h2>Target Users</h2>
+                    <p>The application is designed for Orange customers who prefer planning their branch visits in
+                        advance.</p>
+                    <h5>Primary Users</h5>
                     <ul>
-                        <li>Making service categories easy to understand.</li>
-                        <li>Providing a clear way to select a store.</li>
-                        <li>Organizing date and time selection.</li>
-                        <li>Showing appointment details before confirmation.</li>
+                        <li>Existing Orange customers who need assistance with their accounts or services.</li>
+                        <li>New customers interested in purchasing SIM cards or mobile devices.</li>
+                        <li>Customers looking to subscribe to ADSL or Fiber internet services.</li>
+                        <li>People who want to pay bills or make general inquiries.</li>
                     </ul>
+
+                    <h5>User Needs</h5>
+                    <ul>
+                        <li>Easily find and select the required service.</li>
+                        <li>Choose a convenient branch.</li>
+                        <li>View available appointment dates and times.</li>
+                        <li>Book an appointment without unnecessary steps.</li>
+                        <li>Receive clear booking details.</li>
+                    </ul>
+
                 </section>
                 <section class="cs-sec">
-                    <h2>Defining the Solution</h2>
-                    <p><strong>How Might We?</strong></p>
-                    <p>How might we make booking an appointment at an Orange store simple and convenient for customers?
-                    </p>
-                    <p><strong>Main User Flow</strong></p>
-                    <p>Select Service → Choose Location → Select Date &amp; Time → Review Appointment → Confirmation.
-                    </p>
+                    <h2>User Flows</h2>
+                    <p>The main user journey focuses on making appointment booking straightforward.</p>
+                    <figure class="cs-figure">
+                        <div class="cs-figure-frame">
+                            <img src="userflows_orange.png" width="432" height="940"
+                                alt="Orange appointment booking user flow" loading="lazy">
+                        </div>
+                        <figcaption>
+                            <span>End-to-end appointment booking user flow</span>
+                            <button class="cs-zoom-btn" type="button">Enlarge diagram</button>
+                        </figcaption>
+                    </figure>
+                </section>
+
+                <section class="cs-sec">
+                    <h2>Wireframes</h2>
+                    <p>The wireframing stage focused on organizing the main screens and defining
+                        the booking journey before applying the visual design.</p>
+
+                    <h5>Key Screens planned:</h5>
+                    <ul>
+                        <li>Home screen – Main services and appointment entry point.</li>
+                        <li>Service selection – Available Orange services.</li>
+                        <li>Branch selection – Nearby branches and filtering options.</li>
+                        <li>Date & time selection – Available appointment slots.</li>
+                        <li>Booking confirmation – Summary of appointment details.</li>
+                    </ul>
+
+                    <figure class="cs-figure wf-showcase">
+                        <div class="wf-grid">
+                            <div class="wf-item">
+                                <button type="button" class="wf-shot" aria-label="Enlarge Home screen wireframe">
+                                    <img src="lo-fi orange1.png" width="287" height="632"
+                                        alt="Low-fidelity wireframe 1: Home screen" loading="lazy">
+                                </button>
+                                <span class="wf-label"><b>01</b> Home</span>
+                            </div>
+                            <div class="wf-item">
+                                <button type="button" class="wf-shot" aria-label="Enlarge Service selection wireframe">
+                                    <img src="lo-fi orange 2.png" width="290" height="631"
+                                        alt="Low-fidelity wireframe 2: Service selection" loading="lazy">
+                                </button>
+                                <span class="wf-label"><b>02</b> Services</span>
+                            </div>
+                            <div class="wf-item">
+                                <button type="button" class="wf-shot" aria-label="Enlarge Branch selection wireframe">
+                                    <img src="lo-fi orange 3.png" width="291" height="635"
+                                        alt="Low-fidelity wireframe 3: Branch selection" loading="lazy">
+                                </button>
+                                <span class="wf-label"><b>03</b> Branches</span>
+                            </div>
+                            <div class="wf-item">
+                                <button type="button" class="wf-shot"
+                                    aria-label="Enlarge Date and time selection wireframe">
+                                    <img src="lo-fi orange 4.png" width="290" height="632"
+                                        alt="Low-fidelity wireframe 4: Date and time selection" loading="lazy">
+                                </button>
+                                <span class="wf-label"><b>04</b> Date &amp; Time</span>
+                            </div>
+                            <div class="wf-item">
+                                <button type="button" class="wf-shot"
+                                    aria-label="Enlarge Booking confirmation wireframe">
+                                    <img src="lo-fi orange 5.png" width="291" height="635"
+                                        alt="Low-fidelity wireframe 5: Booking confirmation" loading="lazy">
+                                </button>
+                                <span class="wf-label"><b>05</b> Summary</span>
+                            </div>
+                        </div>
+                        <figcaption>
+                            <span>Low-fidelity wireframes across the 5-step booking flow</span>
+                            <span class="cs-zoom-hint">Click any screen to enlarge</span>
+                        </figcaption>
+                    </figure>
+
                 </section>
                 <section class="cs-sec">
-                    <h2>Design Process</h2>
-                    <p>I started by organizing the appointment booking journey into individual steps. I then created
-                        wireframes to define the structure and content of each screen before moving to the final UI
-                        design.</p>
-                    <p>I used Orange's visual identity as a reference when designing the interface and connected the
-                        main screens in Figma to demonstrate the booking journey.</p>
+                    <h2>Final Screens</h2>
+                    <p>The final interface was designed to provide a clean and accessible booking experience while
+                        maintaining Orange's visual identity.</p>
+                    <figure class="cs-figure wf-showcase">
+                        <div class="wf-grid">
+                            <div class="wf-item">
+                                <button type="button" class="wf-shot" aria-label="Enlarge Home and Services screen">
+                                    <img src="orange-1.webp" width="341" height="763"
+                                        alt="Orange final screen 1: Home and service selection" loading="lazy">
+                                </button>
+                                <span class="wf-label"><b>01</b> Home</span>
+                            </div>
+                            <div class="wf-item">
+                                <button type="button" class="wf-shot" aria-label="Enlarge Branch Locator screen">
+                                    <img src="orange-2.webp" width="345" height="761"
+                                        alt="Orange final screen 2: Branch locations and map" loading="lazy">
+                                </button>
+                                <span class="wf-label"><b>02</b> Locations</span>
+                            </div>
+                            <div class="wf-item">
+                                <button type="button" class="wf-shot" aria-label="Enlarge Select Date and Time screen">
+                                    <img src="orange-3.webp" width="337" height="762"
+                                        alt="Orange final screen 3: Date and time selection" loading="lazy">
+                                </button>
+                                <span class="wf-label"><b>03</b> Date &amp; Time</span>
+                            </div>
+                            <div class="wf-item">
+                                <button type="button" class="wf-shot" aria-label="Enlarge My Profile screen">
+                                    <img src="orange-4.webp" width="336" height="757"
+                                        alt="Orange final screen 4: My Profile and account settings" loading="lazy">
+                                </button>
+                                <span class="wf-label"><b>04</b> Profile</span>
+                            </div>
+                            <div class="wf-item">
+                                <button type="button" class="wf-shot" aria-label="Enlarge Booking Confirmation screen">
+                                    <img src="orange-5.webp" width="337" height="757"
+                                        alt="Orange final screen 5: Booking confirmation" loading="lazy">
+                                </button>
+                                <span class="wf-label"><b>05</b> Confirmation</span>
+                            </div>
+                        </div>
+                        <figcaption>
+                            <span>High-fidelity UI screens in Orange's visual identity</span>
+                            <span class="cs-zoom-hint">Click any screen to enlarge</span>
+                        </figcaption>
+                    </figure>
                 </section>
                 <section class="cs-sec">
-                    <h2>Key Design Decisions</h2>
-                    <p><strong>Decision 1: Step-by-step booking</strong></p>
-                    <p>I separated the booking process into clear stages to help customers understand what they need to
-                        do next.</p>
-                    <p><strong>Decision 2: Service selection</strong></p>
-                    <p>I presented the available services as separate options to make it easier for customers to
-                        identify the service they need.</p>
-                    <p><strong>Decision 3: Appointment details</strong></p>
-                    <p>I included dedicated steps for selecting a location, date, and time, followed by an appointment
-                        review before confirmation.</p>
-                </section>
-                <section class="cs-sec">
-                    <h2>Testing &amp; Improvements</h2>
-                    <p>Formal usability testing was not conducted as part of my documented project work. Therefore, I
-                        cannot report user testing results or claim measured improvements.</p>
-                    <p>If the project continues, I would test the booking journey with customers and observe whether
-                        they can complete the process without assistance.</p>
-                </section>
-                <section class="cs-sec">
-                    <h2>Final Outcome</h2>
-                    <p>The project resulted in a mobile appointment booking concept with an organized user flow,
-                        designed screens, and an interactive Figma prototype.</p>
-                </section>
-                <section class="cs-sec">
-                    <h2>Lessons Learned</h2>
-                    <p>This internship strengthened my skills in wireframing, user flow organization, and interface
-                        design. It also helped me understand how to turn service requirements into a structured digital
-                        experience.</p>
-                    <p>With more time, I would conduct usability testing and refine the booking journey based on actual
-                        customer feedback.</p>
+                    <h2>Design Decisions</h2>
+                    <p>The design focused on creating a simple and
+                        intuitive appointment booking experience while maintaining Orange's brand identity.</p>
+                    <ul>
+                        <li><strong>Brand Consistency:</strong> Used Orange's brand colors to create a familiar and
+                            consistent visual experience.</li>
+                        <li><strong>Clear Service Categories:</strong> Organized services into distinct categories to
+                            help users easily find what they need.</li>
+                        <li><strong>Simplified Booking Flow:</strong> Structured the booking process into clear steps to
+                            make navigation straightforward.</li>
+                        <li><strong>Branch Filtering:</strong> Included filtering options to help users find suitable
+                            branches based on their preferences.</li>
+                        <li><strong>Flexible Scheduling:</strong> Provided date and time selection to allow users to
+                            choose convenient appointment slots.</li>
+                        <li><strong>Booking Confirmation:</strong> Designed a confirmation screen to clearly display
+                            appointment details and reassure users that their booking was completed.</li>
+                    </ul>
                 </section>
             </article>
         </div>
